@@ -1,0 +1,8 @@
+# Ignorar archivos de entorno
+.env
+
+# (opcional) Ignorar dependencias
+node_modules/
+
+# (opcional) Ignorar logs
+*.log
