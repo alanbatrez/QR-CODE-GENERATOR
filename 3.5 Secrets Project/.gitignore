@@ -6,3 +6,6 @@ node_modules/
 
 # (opcional) Ignorar logs
 *.log
+
+# IDE configs
+.idea/
